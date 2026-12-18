@@ -68,7 +68,7 @@ A collection of analytical case studies:
 
 ### Software Engineering
 
-**[Movie Search Application](https://github.com/saquib92/MovieSearchApp)**
+**[Local Scrap Collection Application](https://github.com/saquib92/Kabad_Online)**
 
 A Flutter application demonstrating mobile application development and API integration.
 
