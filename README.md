@@ -42,7 +42,7 @@ I'm now focusing on **Artificial Intelligence, Machine Learning, Data Science an
 ### AI / Computer Vision
 
 **[CNN-Visualizer](https://github.com/saquib92/CNN-Visualizer)**  
-Academic computer-vision notebook containing image-classification experiments using CNNs and InceptionV3 transfer learning, plus a separate Grad-CAM demonstration using a pretrained Xception model. The notebook is being improved for reproducibility and evaluation.
+Academic computer-vision work with the original team-project notebook and a separately labelled [TensorFlow CNN rebuild](https://github.com/saquib92/CNN-Visualizer/tree/main/tensorflow_rebuild) covering Cats vs. Dogs and UTKFace dataset labels. The rebuild includes train/validation/test evaluation code; its training outputs have not yet been recorded.
 
 ### Data Science
 
