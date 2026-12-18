@@ -2,105 +2,84 @@
 
 ### AI/ML Engineer | Computer Vision | Python | Software Engineering
 
-I'm a Computer Science graduate with **2.7 years of professional software development experience**, primarily building mobile applications using Flutter and Dart.
+I'm a Computer Science graduate with **about 2.7 years of professional software development experience**, primarily building mobile applications with Flutter and Dart.
 
-I'm now focused on developing my expertise in **Artificial Intelligence, Machine Learning, Data Science and Computer Vision**. I combine my software engineering background with hands-on learning and projects in Python, data analytics and deep learning.
+I'm now focusing on **Artificial Intelligence, Machine Learning, Data Science and Computer Vision**. My software engineering background gives me experience building applications and integrating APIs; I'm extending that foundation through Python-based learning and applied AI/ML projects.
 
 ---
 
 ## 🎯 Current Focus
 
-- Building practical AI/ML solutions using Python.
-- Exploring Machine Learning and Deep Learning fundamentals.
-- Working on Computer Vision and Convolutional Neural Networks (CNNs).
-- Strengthening data analysis, preprocessing and visualization skills.
-- Developing reproducible projects and improving model evaluation practices.
+- Strengthening Python and the mathematical foundations of machine learning.
+- Learning and applying data preparation, exploratory analysis and feature engineering.
+- Exploring deep learning and computer vision with TensorFlow/Keras.
+- Improving model evaluation, experiment reproducibility and technical documentation.
+- Connecting machine learning experiments with usable software applications.
 
-## 🧠 Technical Skills
+## 🧰 Technologies
 
-**Programming**
-- Python
-- Dart
-- SQL
-
-**Data Analytics**
+**Programming and software engineering**
+- Python, Dart, SQL
+- Flutter, Firebase, REST APIs
 - MySQL
-- Microsoft Excel
-- Power BI
-- Tableau
 
-**Software Engineering**
-- Flutter
-- Firebase
-- REST API Integration
-- State Management
+**Data and analysis**
+- Jupyter Notebook
+- NumPy, Pandas, Matplotlib
+- Excel, Power BI, Tableau
 
-**AI & Machine Learning**
+**AI/ML project exposure**
+- TensorFlow / Keras
 - Convolutional Neural Networks (CNNs)
-- Image Classification
-- Computer Vision
-- Data Science and Machine Learning foundations
+- Transfer learning with InceptionV3
+- Image classification experiments
+- Grad-CAM demonstration
 
-## 🚀 Featured Projects
+*This section reflects tools and techniques used or explored in my projects; it is not a claim of professional experience with every technology.*
 
-### Artificial Intelligence & Machine Learning
+## 🚀 Selected Projects
 
-**[CNN Algorithm Visualizer](https://github.com/saquib92/CNN-Visualizer)**
+### AI / Computer Vision
 
-An academic project exploring image classification using Convolutional Neural Networks (CNNs).
+**[CNN-Visualizer](https://github.com/saquib92/CNN-Visualizer)**  
+Academic computer-vision notebook containing image-classification experiments using CNNs and InceptionV3 transfer learning, plus a separate Grad-CAM demonstration using a pretrained Xception model. The notebook is being improved for reproducibility and evaluation.
 
 ### Data Science
 
-**[Data Science Projects](https://github.com/saquib92/Data-Science-Projects)**
-
-Python programming practice, Data Science learning material, Jupyter notebooks and applied project work.
+**[Data-Science-Projects](https://github.com/saquib92/Data-Science-Projects)**  
+Python fundamentals notebooks and a small JSON-based social-network data exercise covering data loading, exploration and cleaning.
 
 ### Data Analytics
 
-**[Data Analytics Portfolio](https://github.com/saquib92/Data-Analytics-Portfolio)**
-
-A collection of analytical case studies:
-
-- Hiring Process Analytics
-- Instagram User Analytics
-- Operations Analytics and Investigating Metric Spikes
-- Data Analytics Process – Real-Life Case Study
+**[Data-Analytics-Portfolio](https://github.com/saquib92/Data-Analytics-Portfolio)**  
+Case-study reports and presentations on hiring-process metrics, Instagram user analytics, operational metrics and an analytics-process case study.
 
 ### Software Engineering
 
-**[Local Scrap Collection Application](https://github.com/saquib92/Kabad_Online)**
+**[Kabad_Online](https://github.com/saquib92/Kabad_Online)** · **[MovieSearchApp](https://github.com/saquib92/MovieSearchApp)** · **[News-Feed-Web-App](https://github.com/saquib92/News-Feed-Web-App)**
 
-A Flutter application demonstrating mobile application development and API integration.
-
-**[News Feed Web Application](https://github.com/saquib92/News-Feed-Web-App)**
-
-A web-based application built using Flutter.
+Flutter application projects demonstrating my previous focus on mobile and web application development.
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Engineering – Computer Science & Engineering**
-
+**Bachelor of Engineering in Computer Science & Engineering**  
 Anjuman College of Engineering and Technology, Nagpur, India.
 
 ## 💼 Professional Background
 
-2.7 years of professional software development experience, with a focus on Flutter application development, API integrations, Firebase and application development.
+About 2.7 years of software development experience, with work focused on Flutter applications, API integrations and Firebase-backed functionality.
 
-My engineering background helps me approach AI/ML not only from a modelling perspective, but also from the perspective of building maintainable and usable software systems.
+I bring an application-development perspective to AI/ML: beyond experimenting with models, I am interested in understanding how reliable, maintainable intelligent systems can be built and used.
 
 ## 🔭 Career Interests
 
-- AI/ML Engineering
-- Applied Machine Learning
-- Computer Vision
-- Deep Learning
-- Data Science
-- Intelligent Software Systems
+- Applied Artificial Intelligence and Machine Learning
+- Computer Vision and Deep Learning
+- Machine Learning Engineering
+- Data Science and intelligent software systems
 
 ---
 
-**I'm continuously learning, experimenting and building projects to deepen my understanding of Artificial Intelligence and Machine Learning.**
-
-Feel free to explore my repositories and follow my learning journey.
+I'm continuously learning, testing ideas and improving my projects. Feedback and thoughtful collaboration are welcome.
