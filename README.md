@@ -1,3 +1,8 @@
+<!-- GitHub profile banner -->
+<p align="center">
+  <img src="assets/github_profile_banner.jpg" width="100%" alt="Saquib A. Sheikh — Software Engineering and AI/ML" />
+</p>
+
 # Hi, I'm Saquib Sheikh 👋
 
 ### AI/ML Engineer | Computer Vision | Python | Software Engineering
